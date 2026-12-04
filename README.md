@@ -37,10 +37,18 @@ Follow these steps to run the project locally on your machine:
 
 ### 1. Clone the Repository
 ```bash
-git clone [https://github.com/your-username/civis-dashboard.git](https://github.com/your-username/civis-dashboard.git)
+git clone [https://github.com/saidakazstudy-design/civis-dashboard.git](https://github.com/saidakazstudy-design/civis-dashboard.git)
 cd civis-dashboard
 cd backend
 python3 -m uvicorn main:app --reload
 cd frontend
 npm install
 npm run dev
+
+---
+
+## 🚀 Future Roadmap
+
+- **Predictive Analytics (ML Integration):** Implement time-series forecasting models (e.g., Prophet or ARIMA) to predict spikes in municipal service requests across Manhattan neighborhoods based on seasonal trends.
+- **Geospatial Heatmaps:** Integrate interactive mapping libraries (Leaflet.js / Mapbox) to visualize incident density and response bottlenecks geographically alongside bar charts.
+- **Automated Live Data Pipeline:** Connect directly to the NYC Open Data Socrata API for scheduled, real-time ingestion of new 311 service records.
